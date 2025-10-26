@@ -1,0 +1,41 @@
+{
+  "name": "ai-docker-app",
+  "version": "1.0.0",
+  "description": "A full-stack web application with Docker containerization",
+  "main": "index.js",
+  "scripts": {
+    "setup": "./setup.sh",
+    "build": "docker-compose build",
+    "start": "docker-compose up",
+    "start:detached": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "restart": "docker-compose restart",
+    "logs": "docker-compose logs -f",
+    "status": "docker-compose ps",
+    "clean": "docker-compose down -v --rmi all",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "test": "curl -s http://localhost:5000/health && curl -s http://localhost:3000"
+  },
+  "keywords": [
+    "docker",
+    "nodejs",
+    "express",
+    "react",
+    "vite",
+    "fullstack",
+    "microservices"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/ai-docker-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/ai-docker-app/issues"
+  },
+  "homepage": "https://github.com/your-username/ai-docker-app#readme"
+}
